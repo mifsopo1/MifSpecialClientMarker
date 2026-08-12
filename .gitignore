@@ -1,0 +1,14 @@
+﻿# This repository is for the BUILT mod and its changelog only - source lives in the private
+# <Mod>-src repo. Uncooked assets are ignored rather than trusted not to appear, because one
+# stray copy-paste is all it takes to publish them by accident.
+*.uasset
+*.umap
+*.ubulk
+*.uexp
+
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
